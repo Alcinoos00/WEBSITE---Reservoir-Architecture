@@ -62,6 +62,12 @@ export default function V2Footer() {
                         <Link href={v2("/equipements-aix-en-provence")}>Équipements publics</Link>
                         <Link href={v2("/etudes")}>Études avant achat</Link>
                     </p>
+                    {/* Pages villes ajoutées le 2026-11-28 : Search Console les signalait non explorées faute de liens. */}
+                    <p className="v2-label v2-ft-sublabel">Villas en région</p>
+                    <p className="v2-ft-line">
+                        <Link href={v2("/villas-marseille")}>Architecte villa à Marseille</Link>
+                        <Link href={v2("/villas-nimes")}>Architecte villa à Nîmes</Link>
+                    </p>
                 </nav>
             </div>
 

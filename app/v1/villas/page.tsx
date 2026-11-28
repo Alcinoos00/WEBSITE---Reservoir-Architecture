@@ -43,7 +43,6 @@ export default function VillasPage() {
                     { href: "/villas-aix-en-provence", label: "Architecte villa à Aix-en-Provence" },
                     { href: "/villas-marseille", label: "Architecte villa à Marseille" },
                     { href: "/villas-nimes", label: "Architecte villa à Nîmes" },
-                    { href: "/villas-nice", label: "Architecte villa à Nice" },
                     { href: "/contact", label: "Parler d'un projet" },
                 ]}
             >

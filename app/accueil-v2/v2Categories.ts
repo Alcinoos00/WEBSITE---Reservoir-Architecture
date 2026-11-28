@@ -38,10 +38,6 @@ export const V2_CATEGORIES: V2Category[] = [
                 "label": "Architecte villa à Nîmes"
             },
             {
-                "href": "/villas-nice",
-                "label": "Architecte villa à Nice"
-            },
-            {
                 "href": "/contact",
                 "label": "Parler d'un projet"
             }

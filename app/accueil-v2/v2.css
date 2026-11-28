@@ -1417,6 +1417,7 @@ body:has(.v2) { background: #ffffff; }
 .v2 .v2-ft-social img { width: 18px; height: 18px; }
 .v2 .v2-ft-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 20px 40px; padding: 24px 0; }
 .v2 .v2-ft-block .v2-label { margin: 0 0 8px; }
+.v2 .v2-ft-block .v2-ft-sublabel { margin-top: 16px; }
 .v2 .v2-ft-line { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; row-gap: 2px; font-size: var(--t2); }
 .v2 .v2-ft-line a { color: var(--v2-text); padding: 4px 0; }
 .v2 .v2-ft-line a:hover { text-decoration: underline; text-underline-offset: 3px; }

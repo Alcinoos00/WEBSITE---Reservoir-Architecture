@@ -27,6 +27,9 @@ const nextConfig = {
       { source: "/copie-de-tertiaire-1", destination: "/logements", permanent: true },
       { source: "/copie-de-equipements", destination: "/equipements", permanent: true },
       { source: "/logements-collectifs", destination: "/logements", permanent: true },
+      // Page Nice supprimée le 2026-11-28 (aucun projet de l'agence à Nice) : renvoi vers les villas.
+      { source: "/villas-nice", destination: "/villas", permanent: true },
+      { source: "/v1/villas-nice", destination: "/villas", permanent: true },
       // La v2 a remplacé la v1 à la racine le 2026-10-27 : anciennes adresses de test vers les vraies.
       { source: "/v2", destination: "/", permanent: true },
       { source: "/v2/:path*", destination: "/:path*", permanent: true },

@@ -22,7 +22,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
         { url: `${SITE_URL}/equipements-aix-en-provence`, ...dated("/equipements-aix-en-provence"), priority: 0.8, changeFrequency: "monthly" },
         { url: `${SITE_URL}/villas-marseille`, ...dated("/villas-marseille"), priority: 0.9, changeFrequency: "monthly" },
         { url: `${SITE_URL}/villas-nimes`, ...dated("/villas-nimes"), priority: 0.9, changeFrequency: "monthly" },
-        { url: `${SITE_URL}/villas-nice`, ...dated("/villas-nice"), priority: 0.9, changeFrequency: "monthly" },
         { url: `${SITE_URL}/etudes`, ...dated("/etudes"), priority: 0.8, changeFrequency: "monthly" },
         { url: `${SITE_URL}/etude-terrain`, ...dated("/etude-terrain"), priority: 0.8, changeFrequency: "monthly" },
         { url: `${SITE_URL}/etude-de-faisabilite`, ...dated("/etude-de-faisabilite"), priority: 0.8, changeFrequency: "monthly" },

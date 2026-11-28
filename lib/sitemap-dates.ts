@@ -43,7 +43,6 @@ export const SITEMAP_DATES: Record<string, string> = {
     "/villas": "2026-11-18",
     "/villas-aix-en-provence": "2026-11-20",
     "/villas-marseille": "2026-11-20",
-    "/villas-nice": "2026-11-20",
     "/villas-nimes": "2026-11-20",
     "/villas/maison-g": "2026-10-31",
     "/villas/villa-b": "2026-10-31",

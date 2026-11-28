@@ -39,7 +39,6 @@ export function GET() {
         `- [Architecte équipements publics à Aix-en-Provence](${SITE_URL}/equipements-aix-en-provence)`,
         `- [Architecte villa à Marseille](${SITE_URL}/villas-marseille)`,
         `- [Architecte villa à Nîmes](${SITE_URL}/villas-nimes)`,
-        `- [Architecte villa à Nice](${SITE_URL}/villas-nice)`,
         `- [Contact](${SITE_URL}/contact)`,
         "",
         "## Études avant achat",
