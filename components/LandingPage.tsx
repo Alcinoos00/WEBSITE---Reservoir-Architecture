@@ -53,6 +53,8 @@ export type LandingData = {
         eyebrow: string;
         city: string;
         paragraphs: string[];
+        // Lien interne facultatif affiché sous les paragraphes (maillage SEO entre landings).
+        link?: { label: string; href: string };
         cta: string;
         ctaLoc: string;
     };

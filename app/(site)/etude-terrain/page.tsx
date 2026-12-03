@@ -121,6 +121,9 @@ export default function EtudeTerrainPage() {
                         <p className="v2-small">
                             Avant de signer, Serge Ettore, architecte DPLG à Aix-en-Provence, réalise l’analyse de constructibilité du bien que vous voulez acheter (PLU(i), règles de construction, servitudes et risques) : pour y faire construire une maison ou de petits logements, ou, si une maison existe déjà, pour savoir si vous pourrez l’agrandir ou ajouter des annexes. Un rapport clair, sans visite sur place.
                         </p>
+                        <p className="v2-small">
+                            Vous êtes déjà propriétaire et voulez agrandir ? Voir notre page <Link href={v2("/extension-maison-aix-en-provence")}>extension et réhabilitation de maison</Link>.
+                        </p>
                         <p className="v2-tag v2-landing-trust">Architecte DPLG depuis 1999 · Agence fondée en 2013 à Aix-en-Provence · Rapport sous 15 jours ouvrés</p>
                         <div className="v2-cta-actions">
                             <a href={TEL} className="v2-btn">Faire étudier mon terrain · {SITE_PHONE_DISPLAY}</a>
