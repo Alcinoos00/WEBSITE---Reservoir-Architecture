@@ -143,6 +143,7 @@ export const data: LandingData = {
             "Villa contemporaine ou maison d’architecte : l’agence a conçu 10 maisons individuelles, de 140 à 401 m², en construction neuve comme en réhabilitation, à Aix-en-Provence, dans le Gard, l’Hérault et la Dordogne.",
             "Vous avez déjà une maison ? Nous concevons aussi l’extension, la surélévation et la rénovation de maisons existantes à Aix-en-Provence et dans le Pays d’Aix, comme la Villa T, maison de ville aixoise réhabilitée, ou la Villa F, maison de lotissement transformée en villa contemporaine. Avant de lancer les plans, l’étude de terrain vérifie ce que le PLU(i) permet d’ajouter.",
         ],
+        link: { label: "Extension et réhabilitation de maison à Aix-en-Provence →", href: "/extension-maison-aix-en-provence" },
         cta: "Parler de mon projet",
         ctaLoc: "local",
     },

@@ -4,7 +4,8 @@ import { data } from "@/lib/landings/extension-maison-aix-en-provence";
 import { SITE_URL, SITE_DEFAULT_IMAGE, SITE_DEFAULT_IMAGE_ALT } from "@/lib/seo";
 
 export const metadata: Metadata = {
-    title: "Architecte réhabilitation et extension de maison à Aix-en-Provence",
+    // Title réordonné le 03/12/2026 : la requête réelle est « extension maison aix en provence » (Search Console, position 21-24).
+    title: "Extension de maison à Aix-en-Provence : architecte DPLG",
     description:
         "Réhabiliter ou agrandir sa maison à Aix-en-Provence : extension, surélévation, annexe. Architecte DPLG, analyse de constructibilité, déclaration préalable ou permis. Estimation sous 48h.",
     alternates: { canonical: `${SITE_URL}/extension-maison-aix-en-provence` },

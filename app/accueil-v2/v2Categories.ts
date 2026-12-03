@@ -30,6 +30,10 @@ export const V2_CATEGORIES: V2Category[] = [
                 "label": "Architecte villa à Aix-en-Provence"
             },
             {
+                "href": "/extension-maison-aix-en-provence",
+                "label": "Extension de maison à Aix-en-Provence"
+            },
+            {
                 "href": "/villas-marseille",
                 "label": "Architecte villa à Marseille"
             },

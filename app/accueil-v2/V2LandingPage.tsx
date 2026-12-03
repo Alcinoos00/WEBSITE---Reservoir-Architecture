@@ -141,6 +141,9 @@ export default function V2LandingPage({ data, afterSteps }: { data: LandingData;
                         {local.paragraphs.map((t) => (
                             <p className="v2-small" key={t.slice(0, 24)}>{t}</p>
                         ))}
+                        {local.link && (
+                            <p className="v2-small"><Link href={v2(local.link.href)}>{local.link.label}</Link></p>
+                        )}
                         <div className="v2-cta-actions">
                             <a href={TEL} className="v2-btn">{local.cta}</a>
                         </div>
